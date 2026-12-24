@@ -9,27 +9,6 @@ permissions:
   contents: write
 
 jobs:
-  serpiente:
-    name: Serpiente de contribuciones
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - name: Generar los SVG de la serpiente
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-      - name: Publicar en la rama output
-        uses: crazy-max/ghaction-github-pages@v5
-        with:
-          target_branch: output
-          build_dir: dist
-          keep_history: false
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
   contribuciones-3d:
     name: Contribuciones 3D
     runs-on: ubuntu-latest
