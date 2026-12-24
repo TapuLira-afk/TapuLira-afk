@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header" width="100%" alt=""/>
+  <img src="./assets/omori-dia.svg" width="100%" alt="El grupo de Omori caminando hacia la derecha con Lira al frente, de día"/>
 </div>
 
 <h1 align="center">Hola, soy Lira 👋</h1>
@@ -51,6 +51,8 @@
 ## 📈 Actividad
 
 <img src="./profile-3d-contrib/profile-gitblock.svg" width="100%" alt="Calendario de contribuciones 3D"/>
+
+<img src="./assets/omori-noche.svg" width="100%" alt="El grupo caminando hacia la izquierda bajo un cielo morado de noche"/>
 
 ---
 
