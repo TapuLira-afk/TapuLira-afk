@@ -87,7 +87,7 @@ Fuente de escritura a mano con las 16 marcas de acento del español (**á é í 
 
 ### Contribuciones 3D
 
-<img src="./profile-gitblock.svg" width="100%" alt="Calendario de contribuciones 3D"/>
+<img src="./profile-3d-contrib/profile-gitblock.svg" width="100%" alt="Calendario de contribuciones 3D"/>
 
 ### Gráfico de actividad
 
