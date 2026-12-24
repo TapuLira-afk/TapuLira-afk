@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" shape-rendering="crispEdges">
+  <!-- cielo -->
+  <rect width="960" height="190" fill="#B4E7B8"/>
+  <!-- sol -->
+  <rect x="820" y="30" width="40" height="40" fill="#FFE9A0"/>
+  <!-- nubes (separación 400 px = desplazamiento del grupo) -->
+  <g fill="#F8FBF5">
+    <g transform="translate(200,40)">
+      <rect width="60" height="14"/>
+      <rect x="15" y="-10" width="30" height="10"/>
+    </g>
+    <g transform="translate(600,70)">
+      <rect width="60" height="14"/>
+      <rect x="15" y="-10" width="30" height="10"/>
+    </g>
+    <g transform="translate(1000,55)">
+      <rect width="60" height="14"/>
+      <rect x="15" y="-10" width="30" height="10"/>
+    </g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;-400 0" dur="16s" repeatCount="indefinite"/>
+  </g>
+  <!-- suelo -->
+  <rect y="190" width="960" height="50" fill="#E9A8C9"/>
+  <g id="suelo" fill="#D887B2">
+    <rect x="-80" y="214" width="40" height="6"/>
+    <rect x="0" y="214" width="40" height="6"/>
+    <rect x="80" y="214" width="40" height="6"/>
+    <rect x="160" y="214" width="40" height="6"/>
+    <rect x="240" y="214" width="40" height="6"/>
+    <rect x="320" y="214" width="40" height="6"/>
+    <rect x="400" y="214" width="40" height="6"/>
+    <rect x="480" y="214" width="40" height="6"/>
+    <rect x="560" y="214" width="40" height="6"/>
+    <rect x="640" y="214" width="40" height="6"/>
+    <rect x="720" y="214" width="40" height="6"/>
+    <rect x="800" y="214" width="40" height="6"/>
+    <rect x="880" y="214" width="40" height="6"/>
+    <rect x="960" y="214" width="40" height="6"/>
+    <rect x="1040" y="214" width="40" height="6"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;-80 0" dur="4s" repeatCount="indefinite"/>
+  </g>
+</svg>
