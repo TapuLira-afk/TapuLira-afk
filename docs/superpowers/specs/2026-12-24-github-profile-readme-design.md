@@ -103,7 +103,7 @@ workflow + verificación + push + verificación del rendering.
   actionlint v1.7.12, YAML y las 37 URLs del README (todas 200; la serpiente en la
   rama `output` da 404 hasta la primera ejecución del workflow).
 - Correcciones sobre este diseño: Tailwind → Express (stack real del portfolio);
-  el 3D vive en la raíz del repo (`profile-gitblock.svg`), no en `profile-3d-contrib/`;
+  el 3D vive en `profile-3d-contrib/` (la acción crea ese subdir, no la raíz);
   la acción 3D no commitea — lo hace el workflow.
 - El usuario sube el repo él mismo (commit local `a35a1ad` preparado; `docs/` sin
   trackear). Pendiente tras el push: ejecutar el workflow una vez (Actions → Run
